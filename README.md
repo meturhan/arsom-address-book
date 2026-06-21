@@ -39,7 +39,7 @@ arsom-address-book/
 
 ```mermaid
 flowchart TD
-    A[Login Screen] --> B{Correct Password?}
+    A[Login Screen] --> B{"Correct Password?"}
     B -->|Yes| C[Main Menu]
     B -->|No| A
     
@@ -47,25 +47,25 @@ flowchart TD
     C --> E[Search Records]
     C --> F[Update Records]
     
-    D --> G[Enter Name + Description]
+    D --> G["Enter Name + Description"]
     G --> H[INSERT INTO ArSoM]
-    H --> I[Success/Failure Message]
+    H --> I["Success/Failure Message"]
     I --> C
     
     E --> J[Enter search name]
-    J --> K[SELECT * WHERE isim LIKE %name%]
+    J --> K["SELECT * WHERE isim LIKE %name%"]
     K --> L[Results in ComboBox]
     L --> M[Select a contact]
     M --> N[Display description]
     N --> C
     
     F --> O[Enter search name]
-    O --> P[SELECT * WHERE isim LIKE %name%]
+    O --> P["SELECT * WHERE isim LIKE %name%"]
     P --> Q[Select contact to edit]
     Q --> R[Show current description]
     R --> S[Edit description]
-    S --> T[UPDATE ArSoM SET aciklama=...]
-    T --> U[Success/Failure Message]
+    S --> T["UPDATE ArSoM SET aciklama=..."]
+    T --> U["Success/Failure Message"]
     U --> C
 ```
 
